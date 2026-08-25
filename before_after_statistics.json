@@ -1,0 +1,38 @@
+{
+  "initial_row_count": 170,
+  "final_row_count": 160,
+  "exact_duplicates_removed": 10,
+  "near_duplicates_flagged": 10,
+  "total_issue_instances_logged": 206,
+  "rows_with_at_least_one_issue": 121,
+  "field_completeness_before_pct": {
+    "customer_name": 100.0,
+    "email": 95.9,
+    "rating": 100.0,
+    "order_date": 95.3,
+    "price": 100.0,
+    "review_text": 94.7
+  },
+  "invalid_field_counts_after_cleaning_attempt": {
+    "invalid_or_missing_email": 30,
+    "invalid_or_missing_rating": 10,
+    "invalid_or_missing_date": 10,
+    "invalid_or_outlier_price": 11,
+    "missing_review_text": 9
+  },
+  "issue_type_breakdown": {
+    "inconsistent_format": 54,
+    "whitespace_or_casing": 35,
+    "missing": 24,
+    "invalid_format": 23,
+    "non_numeric_format": 18,
+    "out_of_range": 10,
+    "exact_duplicate_row": 10,
+    "near_duplicate": 10,
+    "outlier_high": 6,
+    "word_number": 5,
+    "invalid_non_positive": 5,
+    "whitespace": 4,
+    "unparseable": 2
+  }
+}

@@ -1,0 +1,207 @@
+order_id,field,issue,original_value,action
+1058,customer_name,whitespace_or_casing,MATTHEW MOORE,standardized
+1022,email,invalid_format,michael.perezgmail.com,flagged_invalid
+1022,order_date,inconsistent_format,02/15/2023,standardized_to_2023-02-15
+1069,customer_name,whitespace_or_casing,betty anderson,standardized
+1003,email,missing,,flagged_invalid
+1116,customer_name,whitespace_or_casing,james jones,standardized
+1116,order_date,inconsistent_format,08/03/2024,standardized_to_2024-08-03
+1156,email,invalid_format,michael.clarkhotmail.com,flagged_invalid
+1156,order_date,inconsistent_format,05/05/2023,standardized_to_2023-05-05
+1043,email,invalid_format,barbara.williamshotmail.com,flagged_invalid
+1043,order_date,inconsistent_format,25-Dec-2024,standardized_to_2024-12-25
+1064,email,invalid_format,betty.gonzalezgmail.com,flagged_invalid
+1138,customer_name,whitespace_or_casing,  John   Brown  ,standardized
+1138,rating,out_of_range,6,flagged_invalid
+1138,order_date,missing,,flagged_invalid
+1000,price,non_numeric_format,USD 20.88,standardized_to_20.88
+1080,rating,word_number,five,converted_to_5
+1080,order_date,inconsistent_format,01/27/2023,standardized_to_2023-01-27
+1025,customer_name,whitespace_or_casing,  Betty   Sanchez  ,standardized
+1025,order_date,inconsistent_format,01-Oct-2023,standardized_to_2023-10-01
+1025,review_text,missing,,flagged_missing
+1101,order_date,unparseable,13/45/2023,flagged_invalid
+1078,review_text,missing,,flagged_missing
+1019,order_date,inconsistent_format,"April 13, 2024",standardized_to_2024-04-13
+1019,price,non_numeric_format,$92.71,standardized_to_92.71
+1100,email,invalid_format,richard.martinezoutlook.com,flagged_invalid
+1127,email,whitespace, susan.davis@outlook.com ,trimmed
+1127,price,non_numeric_format,$38.14,standardized_to_38.14
+1124,customer_name,whitespace_or_casing,  Charles   Johnson  ,standardized
+1054,customer_name,whitespace_or_casing,betty robinson,standardized
+1054,order_date,inconsistent_format,03/15/2023,standardized_to_2023-03-15
+1087,email,invalid_format,linda.ramirezoutlook.com,flagged_invalid
+1008,email,invalid_format,margaret.smithoutlook.com,flagged_invalid
+1095,customer_name,whitespace_or_casing,BARBARA WHITE,standardized
+1095,email,whitespace, barbara.white@outlook.com ,trimmed
+1122,email,invalid_format,susan@outlook,flagged_invalid
+1122,review_text,missing,,flagged_missing
+1110,order_date,missing,,flagged_invalid
+1066,customer_name,whitespace_or_casing,  Mark   Harris  ,standardized
+1066,price,non_numeric_format,USD 92.45,standardized_to_92.45
+1091,email,missing,,flagged_invalid
+1091,price,non_numeric_format,USD 41.84,standardized_to_41.84
+1153,customer_name,whitespace_or_casing,mary johnson,standardized
+1120,order_date,inconsistent_format,03/30/2023,standardized_to_2023-03-30
+1113,customer_name,whitespace_or_casing,matthew johnson,standardized
+1113,order_date,missing,,flagged_invalid
+1040,email,whitespace, barbara.davis@yahoo.com ,trimmed
+1040,rating,out_of_range,0,flagged_invalid
+1040,order_date,inconsistent_format,06-Jun-2023,standardized_to_2023-06-06
+1040,price,non_numeric_format,USD 76.30,standardized_to_76.30
+1150,order_date,missing,,flagged_invalid
+1079,email,missing,,flagged_invalid
+1079,order_date,inconsistent_format,23-Aug-2024,standardized_to_2024-08-23
+1089,email,invalid_format,robert@outlook,flagged_invalid
+1089,price,outlier_high,1234.35,flagged_outlier
+1151,price,non_numeric_format,USD 20.88,standardized_to_20.88
+1099,price,non_numeric_format,$63.55,standardized_to_63.55
+1002,order_date,inconsistent_format,07/03/2024,standardized_to_2024-07-03
+1002,price,non_numeric_format,$65.34,standardized_to_65.34
+1073,price,non_numeric_format,USD 25.61,standardized_to_25.61
+1114,customer_name,whitespace_or_casing,THOMAS RODRIGUEZ,standardized
+1013,order_date,inconsistent_format,04/07/2023,standardized_to_2023-04-07
+1020,order_date,inconsistent_format,19-Oct-2023,standardized_to_2023-10-19
+1111,customer_name,whitespace_or_casing,  Matthew   Jackson  ,standardized
+1111,price,non_numeric_format,USD 17.48,standardized_to_17.48
+1093,customer_name,whitespace_or_casing,richard thompson,standardized
+1093,price,non_numeric_format,USD 65.19,standardized_to_65.19
+1051,customer_name,whitespace_or_casing,charles martinez,standardized
+1129,customer_name,whitespace_or_casing,  Barbara   Harris  ,standardized
+1129,order_date,inconsistent_format,10/23/2023,standardized_to_2023-10-23
+1030,rating,out_of_range,0,flagged_invalid
+1030,order_date,inconsistent_format,21-Oct-2023,standardized_to_2023-10-21
+1107,customer_name,whitespace_or_casing,anthony thompson,standardized
+1107,review_text,missing,,flagged_missing
+1023,customer_name,whitespace_or_casing,  Joseph   Moore  ,standardized
+1023,order_date,inconsistent_format,07/12/2024,standardized_to_2024-07-12
+1033,email,invalid_format,linda@yahoo,flagged_invalid
+1033,order_date,inconsistent_format,04/20/2024,standardized_to_2024-04-20
+1039,review_text,missing,,flagged_missing
+1045,price,non_numeric_format,$62.49,standardized_to_62.49
+1118,order_date,inconsistent_format,05/06/2023,standardized_to_2023-05-06
+1118,price,invalid_non_positive,-24.07,flagged_invalid
+1094,customer_name,whitespace_or_casing,SUSAN JACKSON,standardized
+1149,customer_name,whitespace_or_casing,  Mary   Robinson  ,standardized
+1149,email,invalid_format,mary@hotmail,flagged_invalid
+1144,price,outlier_high,1449.00,flagged_outlier
+1139,order_date,inconsistent_format,10/23/2024,standardized_to_2024-10-23
+1132,order_date,inconsistent_format,"August 20, 2024",standardized_to_2024-08-20
+1125,email,invalid_format,jessica@gmail,flagged_invalid
+1125,order_date,missing,,flagged_invalid
+1083,customer_name,whitespace_or_casing,robert hernandez,standardized
+1143,rating,word_number,five,converted_to_5
+1143,price,non_numeric_format,$66.15,standardized_to_66.15
+1137,customer_name,whitespace_or_casing,  Barbara   Harris  ,standardized
+1137,order_date,inconsistent_format,05-May-2024,standardized_to_2024-05-05
+1001,price,outlier_high,697.05,flagged_outlier
+1123,order_date,inconsistent_format,07-Jun-2023,standardized_to_2023-06-07
+1148,review_text,missing,,flagged_missing
+1027,customer_name,whitespace_or_casing,richard perez,standardized
+1027,email,invalid_format,richard@outlook,flagged_invalid
+1027,order_date,inconsistent_format,02/09/2023,standardized_to_2023-02-09
+1155,order_date,inconsistent_format,10/23/2024,standardized_to_2024-10-23
+1085,customer_name,whitespace_or_casing,NANCY ROBINSON,standardized
+1085,email,invalid_format,nancy.robinsongmail.com,flagged_invalid
+1085,rating,word_number,five,converted_to_5
+1075,customer_name,whitespace_or_casing,  Patricia   Perez  ,standardized
+1136,order_date,inconsistent_format,10/22/2023,standardized_to_2023-10-22
+1009,email,invalid_format,thomas@yahoo,flagged_invalid
+1005,rating,out_of_range,0,flagged_invalid
+1020,order_date,inconsistent_format,19-Oct-2023,standardized_to_2023-10-19
+1086,order_date,inconsistent_format,"September 06, 2024",standardized_to_2024-09-06
+1048,order_date,inconsistent_format,"September 03, 2024",standardized_to_2024-09-03
+1006,email,invalid_format,david@hotmail,flagged_invalid
+1006,order_date,inconsistent_format,"July 05, 2024",standardized_to_2024-07-05
+1092,email,missing,,flagged_invalid
+1092,order_date,inconsistent_format,03/22/2024,standardized_to_2024-03-22
+1068,order_date,inconsistent_format,27-May-2023,standardized_to_2023-05-27
+1157,order_date,inconsistent_format,10/22/2023,standardized_to_2023-10-22
+1057,order_date,missing,,flagged_invalid
+1010,customer_name,whitespace_or_casing,  Mark   Clark  ,standardized
+1010,email,invalid_format,mark.clarkgmail.com,flagged_invalid
+1042,email,invalid_format,richard.thompsonyahoo.com,flagged_invalid
+1042,price,non_numeric_format,$20.45,standardized_to_20.45
+1026,order_date,inconsistent_format,"December 03, 2023",standardized_to_2023-12-03
+1031,order_date,inconsistent_format,12/10/2023,standardized_to_2023-12-10
+1049,customer_name,whitespace_or_casing,  Elizabeth   Smith  ,standardized
+1017,order_date,inconsistent_format,02/28/2023,standardized_to_2023-02-28
+1067,rating,out_of_range,6,flagged_invalid
+1067,order_date,unparseable,13/45/2023,flagged_invalid
+1052,price,invalid_non_positive,-44.06,flagged_invalid
+1052,review_text,missing,,flagged_missing
+1007,email,invalid_format,john@gmail,flagged_invalid
+1007,order_date,inconsistent_format,09/02/2024,standardized_to_2024-09-02
+1100,email,invalid_format,richard.martinezoutlook.com,flagged_invalid
+1103,customer_name,whitespace_or_casing,  Jennifer   Garcia  ,standardized
+1103,order_date,inconsistent_format,"September 17, 2024",standardized_to_2024-09-17
+1018,price,non_numeric_format,USD 17.98,standardized_to_17.98
+1090,order_date,inconsistent_format,06/08/2024,standardized_to_2024-06-08
+1140,rating,out_of_range,0,flagged_invalid
+1131,order_date,inconsistent_format,"September 19, 2024",standardized_to_2024-09-19
+1028,rating,out_of_range,0,flagged_invalid
+1108,email,invalid_format,michael.clarkhotmail.com,flagged_invalid
+1108,order_date,inconsistent_format,05/05/2023,standardized_to_2023-05-05
+1030,rating,out_of_range,0,flagged_invalid
+1030,order_date,inconsistent_format,21-Oct-2023,standardized_to_2023-10-21
+1096,customer_name,whitespace_or_casing,joseph perez,standardized
+1096,order_date,inconsistent_format,08/28/2024,standardized_to_2024-08-28
+1145,order_date,inconsistent_format,04-May-2024,standardized_to_2024-05-04
+1038,price,invalid_non_positive,-80.01,flagged_invalid
+1045,price,non_numeric_format,$62.49,standardized_to_62.49
+1134,customer_name,whitespace_or_casing,james anderson,standardized
+1088,price,outlier_high,2434.05,flagged_outlier
+1159,customer_name,whitespace_or_casing,MATTHEW MOORE,standardized
+1126,order_date,inconsistent_format,05-Apr-2024,standardized_to_2024-04-05
+1109,order_date,missing,,flagged_invalid
+1109,price,invalid_non_positive,-118.43,flagged_invalid
+1015,email,missing,,flagged_invalid
+1015,price,outlier_high,5796.90,flagged_outlier
+1076,customer_name,whitespace_or_casing,mary johnson,standardized
+1105,order_date,inconsistent_format,10/19/2023,standardized_to_2023-10-19
+1056,order_date,inconsistent_format,08/13/2024,standardized_to_2024-08-13
+1036,email,whitespace, susan.wilson@gmail.com ,trimmed
+1036,order_date,inconsistent_format,12/13/2024,standardized_to_2024-12-13
+1060,rating,word_number,five,converted_to_5
+1082,email,missing,,flagged_invalid
+1082,review_text,missing,,flagged_missing
+1089,email,invalid_format,robert@outlook,flagged_invalid
+1089,price,outlier_high,1234.35,flagged_outlier
+1137,customer_name,whitespace_or_casing,  Barbara   Harris  ,standardized
+1137,order_date,inconsistent_format,05-May-2024,standardized_to_2024-05-05
+1147,email,invalid_format,charles.moorehotmail.com,flagged_invalid
+1147,order_date,inconsistent_format,05/15/2024,standardized_to_2024-05-15
+1154,order_date,inconsistent_format,05/06/2023,standardized_to_2023-05-06
+1154,price,invalid_non_positive,-24.07,flagged_invalid
+1074,email,missing,,flagged_invalid
+1035,order_date,inconsistent_format,03/24/2023,standardized_to_2023-03-24
+1014,rating,word_number,five,converted_to_5
+1014,order_date,inconsistent_format,16-Jul-2023,standardized_to_2023-07-16
+1055,order_date,inconsistent_format,03/24/2024,standardized_to_2024-03-24
+1138,customer_name,whitespace_or_casing,  John   Brown  ,standardized
+1138,rating,out_of_range,6,flagged_invalid
+1138,order_date,missing,,flagged_invalid
+1102,customer_name,whitespace_or_casing,MICHAEL DAVIS,standardized
+1011,review_text,missing,,flagged_missing
+1012,rating,out_of_range,6,flagged_invalid
+1012,price,non_numeric_format,$26.91,standardized_to_26.91
+1135,order_id,exact_duplicate_row,1135,dropped_kept_first_occurrence
+1020,order_id,exact_duplicate_row,1020,dropped_kept_first_occurrence
+1034,order_id,exact_duplicate_row,1034,dropped_kept_first_occurrence
+1032,order_id,exact_duplicate_row,1032,dropped_kept_first_occurrence
+1100,order_id,exact_duplicate_row,1100,dropped_kept_first_occurrence
+1030,order_id,exact_duplicate_row,1030,dropped_kept_first_occurrence
+1045,order_id,exact_duplicate_row,1045,dropped_kept_first_occurrence
+1089,order_id,exact_duplicate_row,1089,dropped_kept_first_occurrence
+1137,order_id,exact_duplicate_row,1137,dropped_kept_first_occurrence
+1138,order_id,exact_duplicate_row,1138,dropped_kept_first_occurrence
+1151,order_id,near_duplicate,matches order 1000,flagged_for_manual_review
+1155,order_id,near_duplicate,matches order 1139,flagged_for_manual_review
+1005,order_id,near_duplicate,matches order 1152,flagged_for_manual_review
+1157,order_id,near_duplicate,matches order 1136,flagged_for_manual_review
+1057,order_id,near_duplicate,matches order 1150,flagged_for_manual_review
+1108,order_id,near_duplicate,matches order 1156,flagged_for_manual_review
+1097,order_id,near_duplicate,matches order 1158,flagged_for_manual_review
+1159,order_id,near_duplicate,matches order 1058,flagged_for_manual_review
+1076,order_id,near_duplicate,matches order 1153,flagged_for_manual_review
+1154,order_id,near_duplicate,matches order 1118,flagged_for_manual_review
